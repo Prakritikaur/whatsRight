@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "911761871497",
+    "project_id": "whatsright-87aa6",
+    "storage_bucket": "whatsright-87aa6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911761871497:android:d12a1173f1f911b782ac58",
+        "android_client_info": {
+          "package_name": "com.example.cp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrS8k4gkVBq0HxLtBP8FgxZqiV0RBSTDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
